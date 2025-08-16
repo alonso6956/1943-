@@ -1,0 +1,57 @@
+{
+    "inicio": {
+      "texto": "Una mansión apareció en las afueras de Millbrook...",
+      "opciones": {
+        "examinar": {
+          "texto": "Examinar cuidadosamente la puerta y sus alrededores antes de entrar",
+          "siguiente_escena": "examinar_entrada"
+        },
+        "tocar": {
+          "texto": "Tocar la puerta y anunciarte antes de entrar",
+          "siguiente_escena": "tocar_puerta"
+        },
+        "entrar": {
+          "texto": "Entrar directamente sin más dilación",
+          "siguiente_escena": "entrar_directo"
+        },
+        "rodear": {
+          "texto": "Rodear la mansión para buscar otra entrada",
+          "siguiente_escena": "rodear_mansion"
+        }
+      }
+    },
+    "examinar_entrada": {
+      "texto": "Te acercas a la puerta con cautela...",
+      "opciones": {
+        "investigar": {
+          "texto": "Investigar más los nombres grabados en los herrajes",
+          "siguiente_escena": "investigar_nombres"
+        },
+        "entrar": {
+          "texto": "Entrar inmediatamente, algo no está bien aquí",
+          "siguiente_escena": "entrar_urgente"
+        },
+        "retroceder": {
+          "texto": "Retroceder y reconsiderar tu decisión",
+          "siguiente_escena": "dudar_entrada"
+        }
+      }
+    },
+    "tocar_puerta": {
+      "texto": "Te acercas a la puerta con cautela...",
+      "opciones": {
+        "investigar": {
+          "texto": "Investigar más los nombres grabados en los herrajes",
+          "siguiente_escena": "investigar_nombres"
+        },
+        "entrar": {
+          "texto": "Entrar inmediatamente, algo no está bien aquí",
+          "siguiente_escena": "entrar_urgente"
+        },
+        "retroceder": {
+          "texto": "Retroceder y reconsiderar tu decisión",
+          "siguiente_escena": "dudar_entrada"
+        }
+      }
+    }
+  }
